@@ -1,0 +1,130 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+
+  --font-heading-main: "Bebas Neue", sans-serif;
+  --font-heading-slab: "Alfa Slab One", serif;
+  --font-heading-western: "Rye", serif;
+  --font-body: "Libre Baskerville", serif;
+
+  /* Custom Colors from Brief */
+  --color-tex-clay: #C47F5C;
+  --color-tex-oak: #5C4A3A;
+  --color-tex-water: #7BA5A8;
+  --color-tex-dawn: #E8D5C4;
+  --color-tex-stone: #D9D3CC;
+  --color-tex-sage: #6B7C59;
+  --color-tex-cream: #F5F1ED;
+  --color-tex-sunset: #D97941;
+}
+
+:root {
+  /* HSL Conversions roughly matching the hex codes for base Tailwind variables */
+  /* #F5F1ED -> 30 20% 95% */
+  --background: 30 20% 95%; 
+  /* #5C4A3A -> 28 23% 29% */
+  --foreground: 28 23% 29%;
+
+  /* #E8D5C4 -> 30 38% 84% */
+  --card: 30 38% 84%;
+  --card-foreground: 28 23% 29%;
+
+  /* #E8D5C4 */
+  --popover: 30 38% 84%;
+  --popover-foreground: 28 23% 29%;
+
+  /* Primary: #C47F5C -> 20 45% 56% */
+  --primary: 20 45% 56%;
+  --primary-foreground: 30 20% 95%;
+
+  /* Secondary: #7BA5A8 -> 184 22% 57% */
+  --secondary: 184 22% 57%;
+  --secondary-foreground: 28 23% 29%;
+
+  /* Muted: #D9D3CC -> 35 14% 83% */
+  --muted: 35 14% 83%;
+  --muted-foreground: 28 23% 40%;
+
+  /* Accent: #D97941 -> 22 66% 55% */
+  --accent: 22 66% 55%;
+  --accent-foreground: 30 20% 95%;
+
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+
+  /* Border: #D9D3CC / Oak */
+  --border: 35 14% 83%;
+  --input: 35 14% 83%;
+  --ring: 20 45% 56%;
+
+  --radius: 0.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-body antialiased bg-tex-cream text-tex-oak;
+    background-image: url("https://www.transparenttextures.com/patterns/cream-paper.png"); /* Fallback or subtle noise */
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading-main uppercase tracking-wider text-tex-oak;
+  }
+}
+
+@layer utilities {
+  .font-rye {
+    font-family: var(--font-heading-western);
+  }
+  .font-alfa {
+    font-family: var(--font-heading-slab);
+  }
+  .font-bebas {
+    font-family: var(--font-heading-main);
+  }
+  .text-shadow {
+    text-shadow: 2px 2px 0px rgba(92, 74, 58, 0.2);
+  }
+  .text-shadow-sm {
+    text-shadow: 1px 1px 0px rgba(92, 74, 58, 0.2);
+  }
+  .rope-border-y {
+    position: relative;
+    border-top: 2px solid theme('colors.tex-oak');
+    border-bottom: 2px solid theme('colors.tex-oak');
+  }
+  
+  .vintage-card {
+    @apply bg-tex-dawn/80 border-2 border-tex-oak/20 shadow-[4px_4px_0px_0px_rgba(92,74,58,0.2)];
+  }
+}

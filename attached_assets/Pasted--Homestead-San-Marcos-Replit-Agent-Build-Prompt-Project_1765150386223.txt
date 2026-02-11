@@ -1,0 +1,406 @@
+# Homestead San Marcos - Replit Agent Build Prompt
+
+## Project Brief
+
+Build a website for **Homestead San Marcos** - a 73-acre mixed-use residential development in San Marcos, Texas combining traditional homes, tiny home living, and agricultural operations.
+
+---
+
+## Brand Identity
+
+### Visual Direction
+**NOT modern/minimalist/tech startup aesthetic**
+
+**YES vintage Texas/heritage/authentic feel:**
+- Old West typography (think saloon signs, ranch brands, National Park posters)
+- Weathered, textured, hand-crafted aesthetic
+- 1940s-1960s Texas tourism poster influence
+- Land deed/survey document styling
+- Rustic but refined, not trendy
+
+### Color Palette
+
+**Primary Colors:**
+- `#C47F5C` - San Marcos Clay (terracotta/burnt orange)
+- `#5C4A3A` - Hill Country Oak (deep warm brown)
+- `#7BA5A8` - Spring Water Blue (soft blue-green)
+
+**Secondary Colors:**
+- `#E8D5C4` - Dawn Sky (warm cream)
+- `#D9D3CC` - Limestone (soft grey-tan)
+- `#6B7C59` - Live Oak Green (sage)
+- `#F5F1ED` - Background cream
+
+**Accent:**
+- `#D97941` - Sunset Orange (vibrant but earthy)
+
+### Typography
+
+**Headlines:** Use Bebas Neue, Alfa Slab One, or Rye (Google Fonts)
+- Bold, condensed, vintage Western feel
+- Letter-spacing: 2-4px
+- All caps for major headers
+
+**Body:** Libre Baskerville or similar classic serif
+- Readable, timeless, not trendy
+- Line-height: 1.6-1.8
+
+**Accents:** Simple sans-serif for labels/tags
+- All caps, generous spacing
+
+### Design Elements
+
+**DO USE:**
+- Rope borders or dividers
+- Survey/map line aesthetics
+- Badge/crest/emblem styling
+- Textured backgrounds (subtle paper/canvas texture)
+- Simple line illustrations (oak leaves, water, livestock)
+- Faded/weathered effects on graphics
+- Texas flag colors as accents
+
+**DON'T USE:**
+- Gradients (except subtle earth-tone transitions)
+- Drop shadows or glossy effects
+- Rounded corners everywhere
+- Sans-serif body text
+- Bright neon colors
+- Glassmorphism or neumorphism
+- Generic stock photos
+
+---
+
+## Site Structure
+
+### Main Site (Public-Facing)
+
+**Purpose:** Brand mission, community vision, ethos - NOT financials or investment pitch
+
+1. **Hero Section**
+   - Large crest/logo centered
+   - "HOMESTEAD" in huge Western typography
+   - Tagline: "Where Texas Roots Meet Forward Living"
+   - Single CTA button: "Discover Homestead"
+   - Subtle Hill Country landscape background (optional)
+
+2. **About/Vision Section**
+   - Who we are and what we're building
+   - Community-focused narrative
+   - Values: Land stewardship, accessibility, authentic Texas living
+   - Not sales-y, just genuine
+
+3. **The Land**
+   - 73 acres in San Marcos
+   - Hill Country setting
+   - Location advantages (Austin/San Antonio corridor)
+   - Agricultural vision (goats, chickens, gardens)
+   - Community gathering spaces
+
+4. **Living at Homestead**
+   - Traditional home sites
+   - Tiny home community
+   - Shared amenities (not selling features, just showing lifestyle)
+   - Community events and agriculture
+   - What makes it different from typical development
+
+5. **Community & Culture**
+   - Shared agricultural operations
+   - Events and workshops
+   - Texas heritage meets forward thinking
+   - Neighbor-focused, not amenity-focused
+
+6. **Get Involved**
+   - Interested in living here?
+   - Want to learn more?
+   - Investor/lender inquiries → separate link
+   - Contact info
+   - Newsletter signup (optional)
+
+### Investor Portal (Password Protected - Separate Page)
+
+**URL:** `/investors` or `/portal`
+
+**Access:** Simple password wall (username/password form)
+
+**Content:**
+- Complete financial model
+- Development timeline
+- Investment overview
+- Returns and projections
+- Contact for serious inquiries
+
+**NOTE:** This is a completely separate page, not linked from main nav. Only accessible via direct link given to qualified investors/lenders.
+
+### Navigation
+- Fixed header with crest logo (home button)
+- Smooth scroll navigation
+- Simple horizontal nav on desktop
+- Hamburger menu on mobile
+
+---
+
+## Content to Include
+
+### Hero
+```
+HOMESTEAD
+San Marcos, Texas
+
+Where Texas Roots Meet Forward Living
+
+[CTA: Discover Homestead]
+```
+
+### About/Vision
+```
+A NEW KIND OF HOMESTEAD
+
+73 acres in the San Marcos Hill Country, we're building a community 
+that honors Texas heritage while embracing modern rural living.
+
+Not a subdivision. Not a resort. A homestead—where neighbors know 
+each other, land is shared, and life is lived deliberately.
+
+Traditional homes and tiny houses. Working agriculture and gathering 
+spaces. The freedom to put down roots without selling your soul to 
+a mortgage.
+
+This is Texas, evolved.
+```
+
+### The Land
+```
+73 ACRES IN THE HEART OF HILL COUNTRY
+
+Between Austin and San Antonio, along the historic corridor, 
+sits land that's always been special. Springs, oaks, rolling 
+terrain, and enough space to breathe.
+
+• 30 minutes to Austin
+• 45 minutes to San Antonio
+• 10 minutes to San Marcos springs
+• Pure Hill Country character
+
+The land will support goats, chickens, gardens, and greenhouses. 
+Shared agriculture isn't an amenity—it's how we live.
+```
+
+### Living at Homestead
+```
+HOW WE'RE BUILDING
+
+Traditional Home Sites
+1-acre lots for those seeking more space. Build your homestead, 
+your way.
+
+Tiny Home Community
+Modern, efficient living. Own your home, lease the land. 
+Community without compromise.
+
+Shared Agriculture
+Chickens, goats, gardens, greenhouses. Work the land together, 
+share the harvest.
+
+Gathering Spaces
+Event lawn, stage, farmstand, communal areas. Built for 
+connection, not isolation.
+```
+
+### Community & Culture
+```
+ROOTED & REAL
+
+We're not selling a lifestyle. We're building a place where:
+
+• Sunday afternoons mean gathering eggs and tending gardens
+• Friday nights are around the fire pit with neighbors
+• Your kids know where food comes from
+• Your work happens at home, and your home feels like Texas
+
+No HOA micromanaging your fence color.
+No trust fund required.
+No manifesto to sign.
+
+Just good people, good land, and a commitment to doing this 
+together.
+```
+
+### Get Involved
+```
+INTERESTED?
+
+Whether you're looking to call Homestead home or just want 
+to learn more about what we're building, we'd love to hear 
+from you.
+
+Email: hello@homesteadsmtx.com
+Phone: (512) 555-LAND
+
+Investor & Lender Inquiries:
+[Investor Portal] (password protected)
+
+[CTA: Stay Updated - Newsletter Signup]
+```
+
+---
+
+## Technical Requirements
+
+### Main Site Files:
+- `index.html` - Public-facing brand site
+- `style.css` - Organized CSS
+- `script.js` - Minimal vanilla JS
+- `/images/` - Optimized images
+
+### Investor Portal Files:
+- `investors.html` or `/portal/index.html` - Password-protected page
+- Simple login form (username + password check)
+- Use JavaScript to validate credentials
+- On success, display full financial content
+- NOT linked from main navigation
+- Accessible only via direct URL
+
+### Password Protection:
+```javascript
+// Simple client-side protection (upgrade to backend auth later)
+const INVESTOR_USERNAME = "homestead";
+const INVESTOR_PASSWORD = "smtx2024"; // Change this
+
+function checkCredentials(user, pass) {
+  if (user === INVESTOR_USERNAME && pass === INVESTOR_PASSWORD) {
+    // Show investor content
+    return true;
+  }
+  return false;
+}
+```
+
+### Must Have (Main Site):
+- Fully responsive (mobile-first)
+- Smooth scroll navigation
+- Fast loading (optimize images)
+- Semantic HTML
+- Clean, organized CSS
+- Mobile hamburger menu
+- Sticky header on scroll
+- Newsletter signup form (email collection)
+
+### Must Have (Investor Portal):
+- Password wall on page load
+- Full financial model display
+- Development timeline
+- Investment overview
+- Professional presentation
+- Print-friendly format
+- Download PDF option (optional)
+
+### Nice to Have:
+- Subtle scroll animations (fade in, not flashy)
+- Lazy loading for images
+- SEO meta tags for main site
+- Favicon (use crest)
+- Cookie/session for investor login
+- Email signup integration (Mailchimp/etc)
+
+### Performance:
+- No heavy JavaScript libraries
+- Vanilla JS for interactions
+- Compressed images
+- Minimal HTTP requests
+
+---
+
+## Visual References
+
+**Think:**
+- Vintage National Park posters (1930s-1950s)
+- Old Texas ranch branding
+- Western saloon signage
+- Land survey documents
+- Heritage site plaques
+- Brewery/distillery branding (rustic, authentic)
+
+**NOT:**
+- Apple.com
+- Generic SaaS landing pages
+- Real estate broker templates
+- WordPress themes
+- Modern minimalism
+
+---
+
+## Image Requirements
+
+**Crest/Logo:**
+- Primary brand mark
+- Features: Texas flags, longhorns, cowboy hat, horseshoe, rope border
+- "HSM" monogram in center
+- "HOMESTEAD" and "SAN MARCOS" text
+- Use liberally but tastefully
+
+**Other Images:**
+- Hill Country landscapes (optional)
+- Oak trees and springs
+- Property photos (when available)
+- Simple line illustrations over photos
+
+---
+
+## Tone & Copy
+
+**Voice:**
+- Confident but not arrogant
+- Warm but not soft
+- Visionary but practical
+- Texan without being cartoonish
+
+**Writing style:**
+- Short sentences
+- Active voice
+- Concrete numbers and facts
+- No buzzwords or jargon
+- No "reimagine" or "revolutionize"
+
+---
+
+## Replit Agent Instructions
+
+Build TWO pages following this brand guide:
+
+### 1. Main Public Site (`index.html`)
+Focus on:
+- **Brand mission and community vision** - NO financials
+- **Authentic vintage Texas aesthetic** - NOT modern minimalist
+- **Typography-forward design** - Big bold headers, classic serif body
+- **Earthy color palette** - Use the specified hex colors
+- **Clean information hierarchy** - Let content breathe
+- **Mobile-responsive** - Works perfectly on phones
+- **Fast and simple** - No bloat, no frameworks
+- **Tone:** Warm, genuine, not sales-y. This is about place and community.
+
+### 2. Investor Portal (`investors.html` or `/portal/`)
+- **Password-protected page** - Simple login form on load
+- **Professional financial presentation** - Use same brand aesthetic
+- **Contains:** Complete financial model, development timeline, ROI metrics
+- **NOT linked from main site navigation** - Direct URL access only
+- **Clean, printable format** for sharing with qualified investors
+
+**Key Files:**
+- `index.html` - Public brand site
+- `investors.html` - Password-protected investor page
+- `style.css` - Shared styles for both pages
+- `script.js` - Navigation + password check logic
+- `/images/` folder - Optimized images
+
+**Password Setup:**
+Use simple JavaScript validation (can upgrade to backend auth later):
+- Username: `homestead`
+- Password: `smtx2024` (or your choice)
+
+**Test on:**
+- Desktop (1920px)
+- Tablet (768px)
+- Mobile (375px)
+
+The main site should feel like authentic Texas heritage and community vision. 
+The investor portal should be professional and data-rich, but with the same brand aesthetic.
